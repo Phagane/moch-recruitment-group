@@ -5,6 +5,7 @@ import {
   CodeOutlined,
   CustomerServiceOutlined,
 } from "@ant-design/icons";
+import Link from "next/link";
 import { useStyles } from "./styles";
 
 const HomePage = () => {
@@ -14,7 +15,9 @@ const HomePage = () => {
     <main>
       <section className={styles.banner}>
         <h1 className={styles.bannerText}>Welcome to Moch Recruitment</h1>
-        <Button className={styles.bannerButton}>About Us</Button>
+        <Link href="/about" passHref>
+          <Button className={styles.bannerButton}>About Us</Button>
+        </Link>
       </section>
 
       <section className={styles.intro}>
