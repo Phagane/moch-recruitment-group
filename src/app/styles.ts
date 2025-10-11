@@ -1,7 +1,7 @@
 import { createStyles, css } from "antd-style";
 
 export const useStyles = createStyles(() => ({
-    banner: css`
+  banner: css`
     width: 100%;
     height: 60vh;
     position: relative;
@@ -20,7 +20,7 @@ export const useStyles = createStyles(() => ({
     overflow: hidden;
 
 `,
-    bannerText: css`
+  bannerText: css`
     font-size: 3rem;
     font-weight: 700;
     line-height: 1.3;
@@ -30,7 +30,7 @@ export const useStyles = createStyles(() => ({
         font-size: 2rem;
     }
     `,
-    bannerButton: css`
+  bannerButton: css`
     font-size: 1rem;
     padding: 0.75rem 2rem;
     border: none;
@@ -46,53 +46,65 @@ export const useStyles = createStyles(() => ({
         color: #021024 !important;
     }
     `,
-
-    intro: css`
+  intro: css`
     display: flex;
     align-items: flex-start;
     justify-content: center;
-    gap: 3rem;
+    gap: 4rem;   
     padding: 4rem 2rem;
     background-color: #f9fbfd;
 
     @media (max-width: 48rem) {
-        flex-direction: column;
-        text-align: center;
-        align-items: center;
+      flex-direction: column;
+      text-align: center;
+      align-items: center;
+      gap: 1.5rem; 
     }
-    `,
+  `,
 
-    introImage: css`
-    flex: 1;
-    max-width: 36rem;
+  introImage: css`
+    flex: 0 0 auto;   
+    display: flex;
+    justify-content: center;
+    max-width: 45%;           
     img {
-        width: 100%;
-        border-radius: 1rem;
+      width: 100%;
+      max-width: 450px;         
+      max-height: 350px;        
+      object-fit: cover;
+      border-radius: 1rem;
+      display: block;
     }
-    `,
 
-    introText: css`
-    flex: 1;
+    @media (max-width: 48rem) {
+      max-width: 100%;       
+    }
+  `,
+
+  introText: css`
     font-size: 1.1rem;
     color: #021024;
     line-height: 1.8;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    `,
 
-    services: css`
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #052659;
+    }
+  `,
+
+  services: css`
     padding: 4rem 2rem;
     background-color: #052659;
     color: #fff;
     text-align: center;
   `,
-    servicesHeading: css`
+  servicesHeading: css`
     font-size: 2rem;
     margin-bottom: 3rem;
     color: #c1e8ff;
   `,
-    serviceCard: css`
+  serviceCard: css`
     background-color: #5483b3 !important;
     color: #fff;
     border-radius: 1rem;
@@ -114,7 +126,7 @@ export const useStyles = createStyles(() => ({
       color: #f0f8ff;
     }
   `,
-    button: css`
+  button: css`
     margin-top: 1.5rem;
     background-color: #7da0c4;
     border: none;

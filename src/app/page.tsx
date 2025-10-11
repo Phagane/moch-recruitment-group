@@ -18,10 +18,22 @@ const HomePage = () => {
       </section>
 
       <section className={styles.intro}>
-        <div className={styles.introImage}>
-          <Image src="/img1.jpg" alt="Intro" />
-        </div>
-        <div className={styles.introText}>
+        <Col xs={24} md={12} className={styles.introImage}>
+          <Image
+            src="/img1.jpg"
+            alt="Intro"
+            style={{
+              borderRadius: "1rem",
+              width: "100%",
+              maxWidth: "500px",
+              maxHeight: "400px",
+              objectFit: "cover",
+              display: "block",
+            }}
+            preview={true}
+          />
+        </Col>
+        <Col xs={24} md={12} className={styles.introText}>
           <h2>Who We Are</h2>
           <p>
             At Moch Recruitment, we provide top-quality code analysis, best
@@ -29,8 +41,9 @@ const HomePage = () => {
             scalable, and maintainable applications. Our mission is to empower
             engineering teams to deliver high-quality software faster.
           </p>
-        </div>
+        </Col>
       </section>
+
 
       <section className={styles.services}>
         <h2 className={styles.servicesHeading}>Our Services</h2>
