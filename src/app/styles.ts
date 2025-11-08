@@ -93,47 +93,61 @@ export const useStyles = createStyles(() => ({
     }
   `,
 
-  services: css`
-    padding: 4rem 2rem;
-    background-color: #052659;
-    color: #fff;
-    text-align: center;
-  `,
-  servicesHeading: css`
-    font-size: 2rem;
-    margin-bottom: 3rem;
+services: css`
+  padding: 4rem 2rem;
+  background-color: #052659;
+  color: #fff;
+  text-align: center;
+  overflow-x: auto;
+`,
+
+servicesHeading: css`
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  color: #c1e8ff;
+`,
+
+serviceCard: css`
+  background-color: #5483b3 !important;
+  color: #fff;
+  border-radius: 1rem;
+  text-align: center;
+  padding: 2rem 1.5rem;
+  width: 100%;
+  min-height: 22rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .ant-card-body {
+    padding: 0;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    margin: 1rem 0;
     color: #c1e8ff;
-  `,
-  serviceCard: css`
-    background-color: #5483b3 !important;
-    color: #fff;
-    border-radius: 1rem;
-    text-align: center;
-    padding: 2rem 1.5rem;
-    min-height: 16rem;
+  }
 
-    .ant-card-body {
-      padding: 0;
-    }
+  p {
+    color: #f0f8ff;
+    min-height: 4rem;
+  }
+`,
 
-    h3 {
-      font-size: 1.25rem;
-      margin: 1rem 0;
-      color: #c1e8ff;
-    }
-
-    p {
-      color: #f0f8ff;
-    }
-  `,
-  button: css`
-    margin-top: 1.5rem;
-    background-color: #7da0c4;
-    border: none;
-    font-weight: 500;
-    &:hover {
-      background-color: #c1e8ff !important;
-      color: #021024 !important;
-    }
-  `,
+button: css`
+  margin-top: 1.5rem;
+  background-color: #7da0c4;
+  border: none;
+  font-weight: 500;
+  &:hover {
+    background-color: #c1e8ff !important;
+    color: #021024 !important;
+  }
+`,
 }));
