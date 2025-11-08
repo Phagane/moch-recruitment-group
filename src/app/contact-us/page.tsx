@@ -113,13 +113,10 @@ const ContactUs = () => {
               rules={[{ required: true, message: "Please select a service" }]}
             >
               <Select placeholder="Select a service">
-                <Select.Option value="codeReview">Code Review</Select.Option>
-                <Select.Option value="architectureConsulting">
-                  Architecture Consulting
-                </Select.Option>
-                <Select.Option value="developerTraining">
-                  Developer Training
-                </Select.Option>
+                <Select.Option value="Full Cycle Recruitment">Full Cycle Recruitment</Select.Option>
+                <Select.Option value="Learnerships / Internship / YES Programs">Learnerships / Internship / YES Programs</Select.Option>
+                <Select.Option value="CVs Only Required(Learnerships / Internship / YES Programs)">CVs Only Required(Learnerships / Internship / YES Programs)</Select.Option>
+                <Select.Option value="Permanent and Fixed-term Contract">Permanent and Fixed-term Contract</Select.Option>
               </Select>
             </Form.Item>
 

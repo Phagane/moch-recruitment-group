@@ -88,12 +88,12 @@ export const useStyles = createStyles(() => ({
     background-color: #ffffff !important;
     border-radius: 1rem;
     padding: 2rem;
-    min-height: 18rem;
+    min-height: 30rem;
     text-align: left;
     box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.05);
 
     h3 {
-      font-size: 1.4rem;
+      font-size: 1rem;
       margin-bottom: 1rem;
       color: #052659;
     }
@@ -104,4 +104,71 @@ export const useStyles = createStyles(() => ({
       line-height: 1.6;
     }
   `,
+
+    teamSection: css`
+    padding: 6rem 2rem;
+    background-color: #f9fbfd;
+    text-align: center;
+  `,
+
+  teamHeading: css`
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    color: #052659;
+  `,
+
+  teamCard: css`
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    padding-bottom: 1rem;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.1);
+    }
+
+    h3 {
+      margin-top: 1rem;
+      color: #052659;
+      font-size: 1.25rem;
+      font-weight: 600;
+    }
+  `,
+
+  imageWrapper: css`
+    width: 100%;
+    border-radius: 1rem 1rem 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+  `,
+
+  teamImage: css`
+    width: 100%;
+    max-width: 350px;
+    min-height: 450px;
+    max-height: 450px;
+    border-radius: 1rem;
+    object-fit: contain; /* ensures full image is visible */
+  `,
+
+  teamPosition: css`
+    color: #00796b;
+    font-weight: 600;
+    margin-top: 0.25rem;
+    margin-bottom: 0.5rem;
+  `,
+
+  teamDescription: css`
+    font-size: 0.95rem;
+    color: #021024;
+    line-height: 1.6;
+    padding: 0 1rem;
+  `,
+  
 }));
